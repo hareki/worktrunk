@@ -2125,7 +2125,7 @@ pub fn handle_picker(
         .no_info(true) // Hide info line (matched/total counter)
         .preview("") // Enable preview (empty string means use SkimItem::preview())
         .preview_window(preview_window_spec.as_str())
-        // Hardcoded to skim 5.1's built-in `catppuccin-mocha` theme (true-color
+        // Hardcoded to skim's built-in `catppuccin-mocha` theme (true-color
         // RGB, see skim's `theme.rs::catppuccin_mocha`): selected row gets a dark
         // `surface0` background with no fg override (each row keeps its own ANSI
         // spans), matched chars are blue+underlined, the prompt is lavender. We
